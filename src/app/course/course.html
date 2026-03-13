@@ -1,0 +1,23 @@
+
+
+
+<div class="container d-flex flex-wrap gap-4 justify-content-center">
+  @for (item of course; track item.id) {
+    <!-- Card 1: Web Development -->
+    <div class="card" style="width: 18rem;">
+      <div class="card-img-wrapper">
+        <img src="{{item.imageUrl}}" class="card-img-top" height="200px" alt="Web Development">
+      </div>
+      <div class="card-body">
+        <h5 class="card-title">{{item.title}}</h5>
+        <p class="card-text">
+          {{item.description}}
+        </p>
+        <a href="course1.html" class="btn btn-primary">Go Details</a>
+      </div>
+    </div>
+ 
+} @empty {
+<li>There are no items.</li>
+}
+ </div>
